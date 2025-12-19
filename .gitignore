@@ -1,0 +1,74 @@
+# Compiled files
+*.class
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+
+# Build artifacts
+target/
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# Gradle
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+coverage.xml
+*.cover
+
+# JUnit
+junit*.properties
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Ignore solutions (students should solve first!)
+solutions/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
